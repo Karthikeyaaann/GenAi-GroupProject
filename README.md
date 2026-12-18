@@ -5,7 +5,7 @@ The projects explore **Large Language Models (LLMs), Computer Vision, Gesture Co
 
 ---
 
-## 👨‍💻 Team Members  
+ 👨‍💻 Team Members  
 - 👤 Jeeva  
 - 👤 Jaizil Antony  
 - 👤 Sajan  
